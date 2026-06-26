@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.env
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+.next/
+dist/
+.env
+.env.local
+.env.production
+
+# System
+.DS_Store
+*.log
+
+# Uploads / outputs (never commit user data)
+backend/uploads/
+backend/outputs/
